@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKZ. | Urban & Barefoot Sneakers</title>
+    <meta name="description" content="KICKZ - Tienda online de zapatillas deportivas urbanas.">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-banner__content">
+            <div class="cookie-banner__text">
+                <h3>Valoramos tu privacidad</h3>
+                <p>
+                    Nosotros y nuestros socios utilizamos cookies y otras tecnologías para
+                    mejorar tu experiencia, medir el rendimiento y personalizar el marketing.
+                    Detalles en nuestra
+                    <a href="/politica-de-privacidad" target="_blank" rel="noopener">
+                        Política de Privacidad
+                    </a>.
+                </p>
+            </div>
+
+            <div class="cookie-banner__actions">
+                <button id="manage-preferences" class="cookie-btn cookie-btn--secondary" type="button">
+                    Gestionar preferencias
+                </button>
+                <button id="accept-cookies" class="cookie-btn cookie-btn--primary" type="button">
+                    Aceptar
+                </button>
+                <button id="reject-cookies" class="cookie-btn cookie-btn--primary" type="button">
+                    Rechazar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="navbar">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">KICKZ<span>.</span></a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#inicio" class="nav-item">Inicio</a>
+                <a href="#nosotros" class="nav-item">Nosotros</a>
+                <a href="#contacto" class="nav-item">Contacto</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-icon" id="cart-icon" aria-label="Ver carrito" type="button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-counter">0</span>
+                </button>
+
+                <button class="zapatillas-menu" id="zapatillas" aria-label="Abrir menú" aria-expanded="false" type="button">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+
+        <div class="hero-content container">
+            <h1 class="fade-in-up">EL ASFALTO<br><span class="text-accent">ES TUYO</span></h1>
+            <p class="fade-in-up ">Descubre la nueva colección urbana.</p>
+
+            <div class="fade-in-up delay-2">
+                <a href="#productos" class="btn btn-primary btn-lg">Ver Colección</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="promo-bar">
+        <div class="container promo-grid">
+            <div class="promo-item"><span class="promo-emoji">⚡</span><span>Envío express gratis en 24h</span></div>
+            <div class="promo-item"><span class="promo-emoji">👟</span><span>Edición limitada "Night Ride"</span></div>
+            <div class="promo-item"><span class="promo-emoji">🔒</span><span>Compra segura y garantizada</span></div>
+        </div>
+    </div>
+
+    <section class="section products-section" id="productos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Elige tu estilo</h2>
+                <p>Filtra nuestra colección por categoría y descubre el calzado perfecto para ti.</p>
+            </div>
+
+            <div class="filters" aria-label="Filtros de productos">
+                <button class="filter-btn active" data-filter="all" type="button">Todos</button>
+                <button class="filter-btn" data-filter="hombre" type="button">Hombre</button>
+                <button class="filter-btn" data-filter="mujer" type="button">Mujer</button>
+                <button class="filter-btn" data-filter="ninos" type="button">Niños</button>
+            </div>
+
+            <div class="product-grid" id="product-grid">
+                <article class="card product-card show" data-category="mujer" data-id="1" tabindex="0" role="button" aria-label="Ver detalles de NaturWalk Urban">
+                    <div class="card-image">
+                        <img src="fotos/Zapatilla minimalista femenina Saguaro.png" alt="NaturWalk Urban Mujer">
+                        <span class="badge">Nuevo</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-subtitle">Barefoot // Mujer</span>
+                        <h3 class="card-title">NaturWalk Urban</h3>
+                        <p class="card-price">89.99 €</p>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-id="1" type="button">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="card product-card show" data-category="mujer" data-id="2" tabindex="0" role="button" aria-label="Ver detalles de AeroStep Elegance">
+                    <div class="card-image">
+                        <img src="fotos/tacones-ortopedicos.webp" alt="Tacones ortopédicos AeroStep Elegance">
+                        <span class="badge badge-accent">Best Seller</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-subtitle">Tacones Ortopédicos // Mujer</span>
+                        <h3 class="card-title">AeroStep Elegance</h3>
+                        <p class="card-price">119.50 €</p>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-id="2" type="button">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="card product-card show" data-category="mujer" data-id="3" tabindex="0" role="button" aria-label="Ver detalles de Metro Classic W">
+                    <div class="card-image">
+                        <img src="fotos/clasica-mujer.webp" alt="Zapatilla clásica mujer Metro Classic W">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-subtitle">Clásica // Mujer</span>
+                        <h3 class="card-title">Metro Classic W</h3>
+                        <p class="card-price">75.00 €</p>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-id="3" type="button">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="card product-card show" data-category="hombre" data-id="4" tabindex="0" role="button" aria-label="Ver detalles de Urban Primal M">
+                    <div class="card-image">
+                        <img src="fotos/barefood-hombre.webp" alt="Barefoot hombre Urban Primal M">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-subtitle">Barefoot // Hombre</span>
+                        <h3 class="card-title">Urban Primal M</h3>
+                        <p class="card-price">95.00 €</p>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-id="4" type="button">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="card product-card show" data-category="hombre" data-id="5" tabindex="0" role="button" aria-label="Ver detalles de Street Vibe M">
+                    <div class="card-image">
+                        <img src="fotos/hombre-clasica.webp" alt="Zapatilla clásica hombre Street Vibe M">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-subtitle">Clásica // Hombre</span>
+                        <h3 class="card-title">Street Vibe M</h3>
+                        <p class="card-price">85.00 €</p>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-id="5" type="button">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="card product-card show" data-category="ninos" data-id="6" tabindex="0" role="button" aria-label="Ver detalles de Tiny Explorer Base">
+                    <div class="card-image">
+                        <img src="fotos/barefood-niños.webp" alt="Barefoot niños Tiny Explorer Base">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-subtitle">Barefoot // Niños</span>
+                        <h3 class="card-title">Tiny Explorer Base</h3>
+                        <p class="card-price">55.00 €</p>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-id="6" type="button">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="card product-card show" data-category="ninos" data-id="7" tabindex="0" role="button" aria-label="Ver detalles de Recess Pro Kids">
+                    <div class="card-image">
+                        <img src="fotos/clasica-niños.avif" alt="Zapatilla clásica niños Recess Pro Kids">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-subtitle">Clásica // Niños</span>
+                        <h3 class="card-title">Recess Pro Kids</h3>
+                        <p class="card-price">48.00 €</p>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-id="7" type="button">Comprar</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about-section" id="nosotros">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="fotos/Zapatillas urbanas al atardecer.png" alt="Colección de zapatillas al atardecer">
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="subtitle-badge">Sobre KICKZ.</span>
+                    <h2>Nacimos en la calle.</h2>
+                    <p>En KICKZ creemos que el calzado es mucho más que moda. Es la base de tu día a día, el punto de contacto entre tú y la ciudad. Revolucionamos la forma en la que caminas combinando diseños urbanos con ergonomía avanzada.</p>
+
+                    <ul class="features-list">
+                        <li><span>✔</span> Diseño urbano y versátil</li>
+                        <li><span>✔</span> Comodidad sin compromisos</li>
+                        <li><span>✔</span> Respeto por la salud de tu pie</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <h2>Háblanos</h2>
+                <p>¿Dudas sobre tu talla? ¿Sugerencias? Estamos aquí para ayudarte.</p>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" placeholder="Ej. Juan Pérez">
+                            <span class="error-text" id="error-name">Introduce un nombre válido.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+                            <span class="error-text" id="error-email">Introduce un correo válido.</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Asunto</label>
+                        <select id="subject" name="subject">
+                            <option value="">Selecciona un asunto...</option>
+                            <option value="tallas">Dudas de tallaje</option>
+                            <option value="devoluciones">Devoluciones y envíos</option>
+                            <option value="otros">Otros</option>
+                        </select>
+                        <span class="error-text" id="error-subject">Selecciona un asunto.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" placeholder="¿Cómo podemos ayudarte?"></textarea>
+                        <span class="error-text" id="error-message">El mensaje debe tener al menos 10 caracteres.</span>
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary btn-lg btn-block submit-btn">Enviar Mensaje</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+  
+    </footer>
+   <footer class="footer">
+    <div class="container footer-grid">
+
+        <!-- Marca -->
+        <div class="footer-col brand-col">
+            <a href="#inicio" class="footer-logo">KICKZ<span>.</span></a>
+            <p class="footer-desc">
+                Revolucionando tus pasos en la ciudad con estilo y comodidad.
+            </p>
+
+            <div class="footer-socials">
+                <a href="#" target="_blank" rel="noopener">Instagram</a>
+                <a href="#" target="_blank" rel="noopener">Facebook</a>
+                <a href="#" target="_blank" rel="noopener">TikTok</a>
+            </div>
+        </div>
+
+        <!-- Soporte -->
+        <div class="footer-col">
+            <h3>Soporte</h3>
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Guía de tallas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+
+        <!-- Legal -->
+        <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+                <li><a href="#">Aviso legal</a></li>
+                <li><a href="#">Política de privacidad</a></li>
+                <li><a href="#">Política de cookies</a></li>
+                <li><a href="#">Términos y condiciones</a></li>
+            </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col">
+            <h3>Únete a KICKZ.</h3>
+            <p>Recibe novedades y ofertas exclusivas.</p>
+            <form class="footer-newsletter" id="newsletter-form">
+                <input type="email" id="newsletter-email" placeholder="Tu email">
+                <button type="submit">Suscribirse</button>
+            </form>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-payments">
+            <span>Visa</span>
+            <span>Mastercard</span>
+            <span>PayPal</span>
+            <span>Apple Pay</span>
+        </div>
+
+        <p>© 2026 KICKZ. Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+    <div class="modal-backdrop" id="product-modal" aria-hidden="true">
+        <div class="modal-content-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" id="modal-close" aria-label="Cerrar modal" type="button">&times;</button>
+
+            <div class="modal-grid">
+                <div class="modal-image-col">
+                    <img src="" alt="Producto" id="modal-img">
+                </div>
+
+                <div class="modal-details-col">
+                    <span class="modal-category" id="modal-category"></span>
+                    <h2 class="modal-title" id="modal-title"></h2>
+                    <p class="modal-price" id="modal-price"></p>
+                    <p class="modal-desc" id="modal-desc"></p>
+
+                    <div class="modal-features-section">
+                        <h3>Características principales</h3>
+                        <ul class="modal-features-list" id="modal-features-list"></ul>
+                    </div>
+
+                    <div class="modal-features-section">
+                        <h3>Beneficios</h3>
+                        <p id="modal-benefits-text" class="benefits-text"></p>
+                    </div>
+
+                    <div class="modal-action-buttons">
+                        <button class="btn btn-primary btn-lg btn-block" id="modal-buy-btn" type="button">Añadir al carrito</button>
+                        <button class="btn btn-outline btn-lg btn-block hidden" id="modal-cancel-btn" type="button">Cancelar compra</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
+</body>
+</html>
